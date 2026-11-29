@@ -1,3 +1,4 @@
+Note, November 2026: the apibrowser.phillycommunitywireless.org address in step 4 is retired, and this repository is archived.
 
 # PCW Specific Stuff
 
